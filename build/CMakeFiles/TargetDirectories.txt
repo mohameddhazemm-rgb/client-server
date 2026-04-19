@@ -1,0 +1,3 @@
+/home/mohamed/EX9/client-server/build/CMakeFiles/myserver.dir
+/home/mohamed/EX9/client-server/build/CMakeFiles/edit_cache.dir
+/home/mohamed/EX9/client-server/build/CMakeFiles/rebuild_cache.dir
