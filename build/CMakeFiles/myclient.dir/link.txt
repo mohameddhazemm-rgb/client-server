@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/myclient.dir/link.d CMakeFiles/myclient.dir/client.cpp.o -o myclient  /usr/lib/x86_64-linux-gnu/libboost_system.so.1.83.0
